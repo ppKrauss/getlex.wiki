@@ -4,7 +4,7 @@ Welcome to the getlex wiki!
 # Lembretes
 
 ## para o Mantenedor
-Apenas quem mantém o repositório precisa atualizar a tabela de prefixos... A seguir um lembrete dos comandos em uso, que podem ser alterados a qualquer momento, desde que sem interferir nas convenções já adotadas pelo *Projeto `getlex`*. 
+Apenas quem mantém o repositório principal (LexML.gov.br) ou quem mantém espelho, precisa atualizar a tabela de prefixos... A seguir um lembrete dos comandos em uso, que podem ser alterados a qualquer momento, desde que sem interferir nas convenções já adotadas pelo *Projeto `getlex`*. 
 
 ```sql
 -- 
